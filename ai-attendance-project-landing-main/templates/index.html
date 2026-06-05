@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SnapClass | AI-Powered Smart Attendance Management</title>
+    <meta name="description"
+        content="SnapClass automates attendance using face recognition, real-time analytics, and cloud-based monitoring.">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='img/logo.png') }}">
+</head>
+
+<body>
+    <div class="page-shell">
+        <nav class="navbar" aria-label="Primary navigation">
+            <a class="brand" href="#home" aria-label="SnapClass home">
+                <img src="{{ url_for('static', filename='img/app_logo.png') }}" alt="" class="brand-mark">
+                <span>SnapClass</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#platform">Platform</a>
+                <a href="#dashboard">Dashboard</a>
+                <a href="#portals">Portals</a>
+                <a href="#ai">AI Features</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+                    <span class="toggle-track"><span class="toggle-dot"></span></span>
+                </button>
+                <a href="http://localhost:8501" class="btn btn-primary">Get Started</a>
+            </div>
+        </nav>
+
+        <main id="home">
+            <section class="hero-section">
+                <div class="hero-copy">
+                    <div class="eyebrow">
+                        <span class="pulse"></span>
+                        AI classroom intelligence platform
+                    </div>
+                    <h1>AI-Powered Smart Attendance Management</h1>
+                    <p>
+                        Automate attendance using face recognition, real-time analytics, and cloud-based monitoring.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="http://localhost:8501" class="btn btn-primary btn-large">Get Started</a>
+                        <a href="#demo" class="btn btn-secondary btn-large">Watch Demo</a>
+                    </div>
+                    <div class="hero-metrics" aria-label="SnapClass platform metrics">
+                        <div>
+                            <strong>99.2%</strong>
+                            <span>scan accuracy</span>
+                        </div>
+                        <div>
+                            <strong>8 sec</strong>
+                            <span>average roll call</span>
+                        </div>
+                        <div>
+                            <strong>24/7</strong>
+                            <span>cloud monitoring</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual" aria-label="SnapClass AI dashboard preview">
+                    <div class="visual-orbit orbit-one"></div>
+                    <div class="visual-orbit orbit-two"></div>
+                    <div class="ai-console glass-card">
+                        <div class="console-header">
+                            <span class="window-dot"></span>
+                            <span class="window-dot"></span>
+                            <span class="window-dot"></span>
+                            <strong>Live Attendance Scanner</strong>
+                        </div>
+                        <div class="scanner-grid">
+                            <div class="camera-feed">
+                                <div class="face-frame">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                                <img src="{{ url_for('static', filename='img/demo/snap-teacher-flow-5.2-photo-attendance.png') }}"
+                                    alt="SnapClass face recognition attendance capture screen">
+                            </div>
+                            <div class="scan-panel">
+                                <div class="status-pill">Scanning</div>
+                                <h3>CS-401 Morning Batch</h3>
+                                <div class="confidence">
+                                    <span>AI Confidence</span>
+                                    <strong>96%</strong>
+                                </div>
+                                <div class="mini-bars" aria-hidden="true">
+                                    <span style="height: 42%"></span>
+                                    <span style="height: 68%"></span>
+                                    <span style="height: 52%"></span>
+                                    <span style="height: 82%"></span>
+                                    <span style="height: 74%"></span>
+                                    <span style="height: 92%"></span>
+                                </div>
+                                <div class="recognized-list">
+                                    <span>Detected</span>
+                                    <strong>42 / 48 students</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="floating-widget widget-top">
+                        <span class="widget-icon">AI</span>
+                        <div>
+                            <strong>Smart Insight</strong>
+                            <p>Attendance risk predicted for 6 students.</p>
+                        </div>
+                    </div>
+                    <div class="floating-widget widget-bottom">
+                        <div class="ring-small"></div>
+                        <div>
+                            <strong>92%</strong>
+                            <p>Class attendance today</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="platform" class="logo-band">
+                <span>Face Recognition</span>
+                <span>Real-Time Monitoring</span>
+                <span>Prediction Analytics</span>
+                <span>Smart Reports</span>
+                <span>Cloud Sync</span>
+            </section>
+
+            <section id="dashboard" class="section-pad">
+                <div class="section-heading">
+                    <span class="section-kicker">Executive dashboard</span>
+                    <h2>Everything a modern institute needs in one premium control center.</h2>
+                    <p>
+                        Track today, predict tomorrow, and export clean reports without jumping between spreadsheets,
+                        cameras, and manual registers.
+                    </p>
+                </div>
+
+                <div class="dashboard-shell glass-card">
+                    <aside class="sidebar-preview">
+                        <div class="side-brand">
+                            <img src="{{ url_for('static', filename='img/app_logo.png') }}" alt="">
+                            <span>SnapClass</span>
+                        </div>
+                        <a class="side-link active" href="#dashboard">Overview</a>
+                        <a class="side-link" href="#portals">Students</a>
+                        <a class="side-link" href="#portals">Teachers</a>
+                        <a class="side-link" href="#ai">AI Scanner</a>
+                        <a class="side-link" href="#reports">Reports</a>
+                    </aside>
+
+                    <div class="dashboard-preview">
+                        <div class="dashboard-topline">
+                            <div>
+                                <span class="muted-label">Live campus overview</span>
+                                <h3>Attendance Analytics</h3>
+                            </div>
+                            <button class="export-btn" type="button">Export Report</button>
+                        </div>
+
+                        <div class="stat-grid">
+                            <article class="stat-card">
+                                <span>Total Students</span>
+                                <strong>1,284</strong>
+                                <small>+84 this semester</small>
+                            </article>
+                            <article class="stat-card">
+                                <span>Present Today</span>
+                                <strong>1,086</strong>
+                                <small>Live sync active</small>
+                            </article>
+                            <article class="stat-card">
+                                <span>Absent Today</span>
+                                <strong>198</strong>
+                                <small>36 require follow-up</small>
+                            </article>
+                            <article class="stat-card highlight">
+                                <span>Attendance Percentage</span>
+                                <strong>84.6%</strong>
+                                <small>+6.1% vs last week</small>
+                            </article>
+                        </div>
+
+                        <div class="analytics-grid">
+                            <article class="chart-card">
+                                <div class="card-title">
+                                    <h4>Weekly trend</h4>
+                                    <span>Live</span>
+                                </div>
+                                <div class="chart-bars" aria-label="Weekly attendance bar chart">
+                                    <span style="height: 52%"><em>Mon</em></span>
+                                    <span style="height: 68%"><em>Tue</em></span>
+                                    <span style="height: 59%"><em>Wed</em></span>
+                                    <span style="height: 84%"><em>Thu</em></span>
+                                    <span style="height: 76%"><em>Fri</em></span>
+                                    <span style="height: 91%"><em>Sat</em></span>
+                                </div>
+                            </article>
+                            <article class="timeline-card">
+                                <div class="card-title">
+                                    <h4>Recent activity</h4>
+                                    <span>Now</span>
+                                </div>
+                                <ol class="timeline">
+                                    <li><strong>AI scan completed</strong><span>48 faces processed in CS-401</span></li>
+                                    <li><strong>Notification sent</strong><span>Parents updated for low attendance</span></li>
+                                    <li><strong>Report generated</strong><span>Excel and PDF ready for Faculty A</span></li>
+                                </ol>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="portals" class="section-pad portal-section">
+                <div class="section-heading compact">
+                    <span class="section-kicker">Role-based portals</span>
+                    <h2>Built for students, teachers, and admins.</h2>
+                </div>
+
+                <div class="portal-grid">
+                    <article class="portal-card student-card glass-card">
+                        <div class="portal-header">
+                            <div>
+                                <span class="section-kicker">Student Portal</span>
+                                <h3>Personal attendance intelligence</h3>
+                            </div>
+                            <a href="http://localhost:8501" class="mini-link">Open</a>
+                        </div>
+                        <div class="student-profile">
+                            <img src="{{ url_for('static', filename='img/demo/snap-student-flow-3-dashboard.png') }}"
+                                alt="SnapClass student dashboard screen">
+                            <div class="profile-copy">
+                                <strong>Aditya Sharma</strong>
+                                <span>B.Tech CSE - Semester 6</span>
+                            </div>
+                            <div class="attendance-ring">87%</div>
+                        </div>
+                        <div class="subject-list">
+                            <div><span>Machine Learning</span><strong>94%</strong></div>
+                            <div><span>Database Systems</span><strong>88%</strong></div>
+                            <div><span>Computer Vision</span><strong>81%</strong></div>
+                        </div>
+                        <button class="report-button" type="button">Download attendance report</button>
+                    </article>
+
+                    <article class="portal-card teacher-card glass-card">
+                        <div class="portal-header">
+                            <div>
+                                <span class="section-kicker">Teacher Portal</span>
+                                <h3>Capture, manage, and report instantly</h3>
+                            </div>
+                            <a href="http://localhost:8501" class="mini-link">Launch</a>
+                        </div>
+                        <div class="teacher-tools">
+                            <div class="tool-tile active">
+                                <span></span>
+                                <strong>Live camera scanner</strong>
+                            </div>
+                            <div class="tool-tile">
+                                <span></span>
+                                <strong>Student management</strong>
+                            </div>
+                            <div class="tool-tile">
+                                <span></span>
+                                <strong>PDF and Excel exports</strong>
+                            </div>
+                        </div>
+                        <div class="camera-card">
+                            <img src="{{ url_for('static', filename='img/demo/snap-teacher-flow-2-dashboard.png') }}"
+                                alt="SnapClass teacher dashboard screen">
+                            <div class="scan-line"></div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="ai" class="section-pad ai-section">
+                <div class="section-heading">
+                    <span class="section-kicker">AI features</span>
+                    <h2>Automation that feels effortless in the classroom.</h2>
+                </div>
+
+                <div class="ai-grid">
+                    <article class="ai-card">
+                        <span class="ai-icon">01</span>
+                        <h3>Face Recognition Attendance</h3>
+                        <p>Identify students from live camera input or class photos with confidence scoring.</p>
+                    </article>
+                    <article class="ai-card">
+                        <span class="ai-icon">02</span>
+                        <h3>Real-Time Attendance Monitoring</h3>
+                        <p>See present and absent counts update immediately across teacher and admin dashboards.</p>
+                    </article>
+                    <article class="ai-card">
+                        <span class="ai-icon">03</span>
+                        <h3>Attendance Prediction Analytics</h3>
+                        <p>Predict shortage risk before it becomes a compliance issue for students.</p>
+                    </article>
+                    <article class="ai-card">
+                        <span class="ai-icon">04</span>
+                        <h3>Automated Notifications</h3>
+                        <p>Trigger smart reminders for students, faculty, and parents based on thresholds.</p>
+                    </article>
+                    <article class="ai-card">
+                        <span class="ai-icon">05</span>
+                        <h3>Smart Attendance Insights</h3>
+                        <p>Surface patterns by subject, semester, date range, and individual learning behavior.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="demo" class="showcase-section section-pad">
+                <div class="showcase-copy">
+                    <span class="section-kicker">Product experience</span>
+                    <h2>A polished EdTech SaaS experience for modern attendance operations.</h2>
+                    <p>
+                        SnapClass combines a premium landing experience with practical product screens for attendance
+                        capture, analytics, history, and reports.
+                    </p>
+                    <div class="showcase-actions">
+                        <a href="http://localhost:8501" class="btn btn-primary">Start AI Attendance</a>
+                        <a href="#dashboard" class="btn btn-secondary">View Dashboard</a>
+                    </div>
+                </div>
+                <div class="showcase-media glass-card">
+                    <img src="{{ url_for('static', filename='img/demo/snap-landing.png') }}"
+                        alt="SnapClass application preview">
+                </div>
+            </section>
+        </main>
+
+        <footer class="main-footer">
+            <div>
+                <a class="brand footer-brand" href="#home">
+                    <img src="{{ url_for('static', filename='img/app_logo.png') }}" alt="" class="brand-mark">
+                    <span>SnapClass</span>
+                </a>
+                <p>AI-powered attendance management for modern classrooms, labs, and institutes.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#platform">Platform</a>
+                <a href="#dashboard">Dashboard</a>
+                <a href="#portals">Portals</a>
+                <a href="#ai">AI Features</a>
+            </div>
+            <span class="copyright">Copyright 2026 SnapClass AI. Built for educators.</span>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+
+</html>
